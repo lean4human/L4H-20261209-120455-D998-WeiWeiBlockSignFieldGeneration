@@ -9,5 +9,34 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-120455-D998-WeiWeiBlockSignFieldGeneration",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For integers $M,n\\ge1$, define the block-sign Dirichlet series\n\n$$\nS_n(M)=\\sum_{\\substack{j\\ge1\\\\j\\ \\mathrm{odd}}}\\frac{\\operatorname{sgn}(\\sin(\\pi j/(2M)))}{j^{2n+1}}.\n$$\n\nWrite $\\omega_d=\\exp(2\\pi i/d)$ and $F_M=\\mathbb Q(\\omega_{d(M)})\\cap\\mathbb R$, where\n\n$$\nd(M)=\\begin{cases}4M&\\text{if }M\\text{ is even},\\\\M&\\text{if }M\\text{ is odd}.\\end{cases}\n$$\n\nProve that for every $M,n\\ge1$ the normalized series value generates $F_M$ over $\\mathbb Q$, so that\n\n$$\n\\mathbb Q\\!\\left(\\frac{S_n(M)}{\\pi^{2n+1}}\\right)=F_M.\n$$",
+          "title": "Real cyclotomic field generation by block-sign Dirichlet series values",
+          "value": "Identifying the generated field determines the exact algebraic degree of the normalized series value for every block length and exponent, in terms of the cyclotomic conductor."
+        },
+        "zh": {
+          "statement": "对正整数 $M,n$，定义分块符号 Dirichlet 级数\n\n$$\nS_n(M)=\\sum_{\\substack{j\\ge1\\\\j\\ \\mathrm{odd}}}\\frac{\\operatorname{sgn}(\\sin(\\pi j/(2M)))}{j^{2n+1}}.\n$$\n\n记 $\\omega_d=\\exp(2\\pi i/d)$，取实分圆域 $F_M=\\mathbb Q(\\omega_{d(M)})\\cap\\mathbb R$，其中\n\n$$\nd(M)=\\begin{cases}4M,&M\\text{ 为偶数},\\\\M,&M\\text{ 为奇数}.\\end{cases}\n$$\n\n证明对所有正整数 $M,n$，归一化级数值在 $\\mathbb Q$ 上生成 $F_M$，即\n\n$$\n\\mathbb Q\\!\\left(\\frac{S_n(M)}{\\pi^{2n+1}}\\right)=F_M.\n$$",
+          "title": "分块符号 Dirichlet 级数值生成实分圆域",
+          "value": "确定生成域即可给出每种块长和指数下归一化级数值的确切代数次数。所用的分圆域导子随块长奇偶而变。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jesse D. Wei",
+          "Guo Wei"
+        ],
+        "locator": "§6(1), “Degrees of block-sign values,” p. 19. Definition 3.14 and Theorem 3.17 on p. 8 give the series and field.",
+        "path": "README.md",
+        "prior_credit": "Jesse D. Wei and Guo Wei posed the universal generation question. Their Theorem 3.17 proves field membership, Theorem 5.8 proves generation for M = 2p with p an odd prime, and Proposition 3.20 reports a bounded numerical check. The frozen TrureTuring index records WeiWeiBlockSign.result as a formal proof of the full assertion.",
+        "revision": "23427a38ffc7cd46ab683a872807481da68d5384",
+        "sha256": "b6d89ce95dcfa91f46e1631ed5bead0ab9d996b1e38b27201a26302355bec7a6"
+      },
+      "state": "preparing",
+      "target_digest": "9f6af0b55b1f93c1602ca1a71f651d0a3924fcfbfa6f28552ea0c171cd186ce4"
+    }
+  }
 }
